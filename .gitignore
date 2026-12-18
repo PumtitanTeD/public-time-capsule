@@ -1,0 +1,36 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build output
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Tests
+test-results
+playwright-report
+blob-report
+coverage
+
+# Tooling / local scratch
+.impeccable
+shots
+*.log
+*.local
+.vite
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+
+# OS
+desktop.ini
+
+# Env
+.env
+.env.*
+!.env.example

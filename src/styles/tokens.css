@@ -1,0 +1,126 @@
+/* ==========================================================================
+   Public Time Capsule — design tokens
+   Dreamy cosmic night: deep indigo, soft violet light, warm amber sparks.
+   ========================================================================== */
+
+:root {
+  /* colour */
+  --bg-0: #050410;
+  --bg-1: #090718;
+  --bg-2: #110c27;
+  --bg-3: #1a1336;
+  --surface: rgba(24, 18, 50, 0.72);
+  --surface-soft: rgba(30, 23, 62, 0.5);
+  --surface-strong: rgba(18, 14, 38, 0.92);
+  --surface-raised: rgba(38, 29, 74, 0.86);
+
+  --text: #f2eeff;
+  --text-soft: #d7d0f2;
+  --text-muted: #b0a6d1;
+  --text-dim: #81779f;
+
+  --line: rgba(168, 150, 255, 0.16);
+  --line-strong: rgba(190, 175, 255, 0.32);
+  --line-warm: rgba(255, 201, 138, 0.28);
+
+  --violet: #a58bff;
+  --violet-bright: #c4b2ff;
+  --violet-deep: #5b3fd6;
+  --indigo: #3a2a86;
+  --cyan: #78dcf5;
+  --cyan-deep: #2a7f9c;
+  --amber: #ffc98a;
+  --amber-deep: #b4713a;
+  --rose: #ff9fc4;
+  --mint: #8ff0c4;
+  --danger: #ff8f96;
+  --danger-deep: #7a2430;
+  --success: #8ff0c4;
+  --warning: #ffd28a;
+
+  --focus: #c9b6ff;
+
+  /* typography */
+  --font-sans: 'Noto Sans Thai', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Cormorant Garamond', 'Noto Sans Thai', Georgia, serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --text-3xl: clamp(1.9rem, 1.4rem + 2.2vw, 2.9rem);
+  --text-4xl: clamp(2.4rem, 1.6rem + 3.6vw, 4.2rem);
+
+  /* space & shape */
+  --shell: 1280px;
+  --gutter: clamp(1rem, 0.4rem + 3vw, 3rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* depth */
+  --shadow-deep: 0 40px 90px -50px rgba(0, 0, 0, 0.95);
+  --shadow-card: 0 24px 60px -36px rgba(3, 2, 12, 0.9);
+  --shadow-float: 0 30px 80px -40px rgba(90, 60, 200, 0.55);
+  --glow-violet: 0 0 60px -10px rgba(140, 110, 255, 0.45);
+  --glow-amber: 0 0 50px -14px rgba(255, 190, 120, 0.45);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 520ms;
+
+  --header-height: 76px;
+  --z-header: 40;
+  --z-overlay: 60;
+  --z-modal: 70;
+  --z-toast: 80;
+}
+
+/* Per-vessel-theme accents, applied on a wrapper element. */
+.theme-midnight-violet {
+  --accent: #a58bff;
+  --accent-soft: #cbb9ff;
+  --accent-deep: #33245f;
+  --accent-glow: rgba(140, 110, 255, 0.42);
+}
+.theme-dawn-amber {
+  --accent: #ffbe7d;
+  --accent-soft: #ffd9b0;
+  --accent-deep: #4a2c1c;
+  --accent-glow: rgba(255, 170, 90, 0.38);
+}
+.theme-deep-sea {
+  --accent: #6fd4ef;
+  --accent-soft: #b3ecfa;
+  --accent-deep: #103849;
+  --accent-glow: rgba(90, 200, 235, 0.36);
+}
+.theme-rose-quartz {
+  --accent: #ff9fc4;
+  --accent-soft: #ffc7dd;
+  --accent-deep: #4b1f33;
+  --accent-glow: rgba(255, 140, 190, 0.36);
+}
+.theme-forest-static {
+  --accent: #8ff0c4;
+  --accent-soft: #c5f9e0;
+  --accent-deep: #103c31;
+  --accent-glow: rgba(120, 240, 190, 0.32);
+}
